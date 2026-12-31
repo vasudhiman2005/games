@@ -46,8 +46,10 @@ $('n').textContent=n==1?'1 game':n+' games';$('e').hidden=n>0;for(const b of $('
 $('m').onclick=()=>{max+=60;draw()};
 q.oninput=()=>{max=60;k='All';draw();h?.snapshot?.(()=>({q:q.value,k}))};
 $('r').onclick=()=>{q.value='';k='All';draw();q.focus()};
+const hash=()=>{let w='';try{w=decodeURIComponent(location.hash.slice(1)).replace(/[-_+]/g,' ')}catch{}if(w){q.value=w;k='All';max=60}draw()};
+addEventListener('hashchange',hash);
 const start=async d=>{try{G=await(await fetch('games.json')).json()}catch{$('n').textContent='The games did not load. Please refresh the page.';return}
 G.forEach(g=>g.t=norm(' '+g.slice(1,3).join(' ')+' '+g[4]+' '+g[5]));$('c').append(...['All',...new Set(G.map(g=>g[4]))].map(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{max=60;k=t;q.value='';draw();h?.snapshot?.(()=>({q:q.value,k}))};return b}));
-if(d?.q)q.value=d.q;if(d?.k)k=d.k;draw()};
+if(d?.q)q.value=d.q;if(d?.k)k=d.k;hash()};
 h?.ready?h.ready(start):start(h?.data);
 }</script></body></html>
