@@ -1,6 +1,7 @@
 [
 ["moto", "Blind Crest", "Race a motorcycle down a country road", "https://blind-crest.zavrenn.workers.dev/", "Motorcycle", "speed moto bike race fast"],
 ["wave", "Second Reef", "Surf a 100 ft wave in first person", "https://secondreef.surf/", "Water", "surf wave ocean sea"],
+["nazare", "Nazaré 3D Map", "Take the ocean away and see the canyon under it", "https://romandenisov.com/nazare", "Water", "nazare wave ocean canyon map portugal surf"],
 ["rally", "Trollvei 84", "Drive a rally stage in the rain", "https://rallybenchbymatthewabides.xyz/", "Cars", "rally co-driver forest rain car"],
 ["london", "Boris Bikes", "Cycle through London with a corgi", "https://borisbikes.terminum.ai/", "Bikes", "corgi dog london uk cycle"],
 ["sf", "Ride Around SF", "Ride a scooter or call a robot taxi", "https://ridearoundsf.com/", "Cars", "taxi san francisco scooter waymo usa"],
@@ -23,6 +24,7 @@
 ["cable", "Max Rider", "Snowboard the Golden Gate Bridge", "https://squirrel-brain-games.itch.io/maxrider", "Snow", "cable snowboard golden gate san francisco"],
 ["jalur", "Jalur", "Dance on the front of a racing boat", "https://jalur.sonnylab.com/", "Water", "aura boat indonesia race"],
 ["ceylon", "Ceylon Rail", "Drive a train over Nine Arch Bridge", "https://ceylonrail.yasithfernando.com/drive/", "Trains", "ella sri lanka train bridge"],
+["sea-train", "Sea Train World", "Ride a train that crosses the sea", "https://eeggyy123.github.io/Sea-Train-World/", "Trains", "ticket train sea water sky calm spirited"],
 ["auto", "Auto in Bangalore", "Drive an auto rickshaw in the rain", "https://benglooru.com/play", "India", "auto rickshaw bangalore bengaluru india"],
 ["lofi", "Lofi New Delhi", "Study music at India Gate", "https://loficities.com/new-delhi", "Calm", "delhi india gate music study lofi"],
 ["swing", "Swingverse", "Swing between New York buildings", "https://swingverse.app/", "Flying", "swing new york spider city"],
